@@ -2,7 +2,7 @@
   "ai": {
     "provider": "openai",
     "model": "glm-4-flash",
-    "base_url": "https://open.bigmodel.cn/api/pass/v4",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
     "api_key_env": "ZHIPU_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
